@@ -2,7 +2,7 @@
 
 ![Deployment status](https://github.com/fildon/time-after-time/actions/workflows/deploy.yml/badge.svg)
 
-An exploration in alternative visualizations of time. Deployed at [time-after-time](https://fildon.me/time-after-time)
+An exploration in alternative visualizations of time. Deployed at [time-after-time](https://rupertmckay.com/time-after-time)
 
 ## Getting Started
 
